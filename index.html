@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee blog</title>
+    <style>
+        th, td {
+            border: 1px solid #333;
+            }
+
+        th, td {
+        padding: 8px; 
+        }
+    </style>
+</head>
+<body>
+    <h1>Coffee blog</h1>
+    <form action="">
+        <table>
+            <tr>
+                <th><label for="title">Название напитка</label></th>
+                <td><input type="text" name="title" placeholder="Американо"></td>
+            </tr>
+            <tr>
+                <th><label for="sort">Сорт кофе</label></th>
+                <td>
+                    <select name="sort" id="sort">
+                        <option>Гватемала</option>
+                        <option>Арабика</option>
+                        <option>Робуста</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="radio" name="strong" value="Крепкая">Крепкая</td>
+            </tr>
+            <tr>
+                <th><label for="strong">Крепкость обжарки</label></th>
+                <td>
+                    <input type="radio" name="strong" value="Средняя"> Средняя
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="radio" name="strong" value="Легкая"> Легкая</td>
+            </tr>
+            <tr>
+                <th><label for="image">Изображение</label></th>
+                <td><input type="text" name="image"></td>
+            </tr>
+            <tr>
+                <th><label for="cost">Стоимость напитка</label></th>
+                <td><input type="number" name="cost"></td>
+            </tr>
+            <tr>
+                <th><label for="description">Описание</label></th>
+                <td><textarea name="description" id="description"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="submit" value="Добавить напиток" name="table"></td>
+            </tr>
+        </table>   
+    </form>
+    <br>
+    <table id="table">
+        <tr>
+            <th>Изображение</th>
+            <th>Название</th>
+            <th>Сорт</th>
+            <th>Крепкость обжарки</th>
+            <th>Стоимость</th>
+            <th>Описание</th>
+        </tr>
+        <tr>
+            <td><label for="image"></label></td>
+            <td><label for="title"></label></td>
+            <td><label for="sort"></label></td>
+            <td><label for="strong"></label></td>
+            <td><label for="cost"></label></td>
+            <td><label for="description"></label></td>
+        </tr>
+    </table>
+    <script src="https://queen-leksa.github.io/111/script.js"></script></body>
+</html>
